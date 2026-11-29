@@ -1,15 +1,19 @@
-# Hi, I’m Abhishek
+# Abhishek Kumar Aakoju
 
-I’m a 2025 Computer Science and Engineering graduate looking for my first Python developer or software engineering role. I build web apps with Flask and JavaScript, and I enjoy connecting what users see on the page to what happens in the database.
+**Python developer · 2025 Computer Science & Engineering graduate**
 
-## Selected projects
+I build web apps with Flask and JavaScript. In Web Genie, I worked on the part that lets you preview a generated site and download its source. In Nirvana Restaurant, customers can go from browsing a menu to placing an order. I’m looking for a junior Python developer or software engineer role.
 
-- **Web Genie** turns a plain-English description into a website. I worked on the responsive interface, the live preview, and the download flow so users could try a generated page before saving it.
-- **Nirvana Restaurant** lets customers book a table, add dishes to a cart, and place an order. An admin dashboard brings orders and reservations into one place.
-- **[Employee Payroll Management](https://github.com/abhishek-aakoju/employee-payroll-management)** is a JavaScript project that uses functions to organize payroll calculations.
+## Featured projects
 
-## Tools I use
+| Project | What you can try | Built with |
+| --- | --- | --- |
+| [**Web Genie**](https://github.com/abhishek-aakoju/web-genie#readme) | Describe a website, preview the result, inspect its source, and export it as a ZIP. An offline demo lets you try the workflow without an AI key. | Python, Flask, MongoDB |
+| [**Nirvana Restaurant**](https://github.com/abhishek-aakoju/Restaurant-Website#readme) | Reserve a table or order a biryani for pickup or delivery. The staff dashboard brings bookings and orders together. | Flask, MongoDB, Jinja, JavaScript |
+| [**Employee Payroll Calculator**](https://github.com/abhishek-aakoju/employee-payroll-management#readme) | Run a sample payslip calculation and test how bonuses, attendance, and invalid inputs affect the result. | JavaScript, Node.js |
 
-**Backend and data:** Python, Flask, REST APIs, SQL, MySQL, MongoDB  
-**Frontend:** JavaScript, HTML, CSS, Bootstrap  
-**Development:** Git, GitHub, VS Code
+## Toolbox
+
+**Backend & data** · Python, Flask, REST APIs, SQL, MySQL, MongoDB  
+**Frontend** · JavaScript, HTML, CSS, Bootstrap  
+**Development** · Git, GitHub, VS Code
