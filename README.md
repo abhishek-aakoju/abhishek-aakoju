@@ -4,6 +4,8 @@
 
 I build web apps with Flask and JavaScript. In Web Genie, I worked on the part that lets you preview a generated site and download its source. In Nirvana Restaurant, customers can go from browsing a menu to placing an order. I’m looking for a junior Python developer or software engineer role.
 
+[Connect on LinkedIn](https://www.linkedin.com/in/aakoju-abhishek-kumar-966790247)
+
 ## Featured projects
 
 | Project | What you can try | Built with |
