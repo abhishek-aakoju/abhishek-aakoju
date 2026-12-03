@@ -1,6 +1,6 @@
 # Abhishek Kumar Aakoju
 
-**Python developer · 2025 Computer Science & Engineering graduate**
+**Python developer · Computer Science & Engineering graduate**
 
 I build web apps with Flask and JavaScript. In Web Genie, I worked on the part that lets you preview a generated site and download its source. In Nirvana Restaurant, customers can go from browsing a menu to placing an order. I’m looking for a junior Python developer or software engineer role.
 
